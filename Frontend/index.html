@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AISummarizer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.snow.css" rel="stylesheet">
+</head>
+<body>
+    
+    <h1 class="text-center mt-4 m-2 text-primary">Summarize Your Note!</h1>
+
+    <h4 class="text-center mt-4 m-2 text-success mb-4">Enter Your Content</h4>
+    <form id="formSubmit" enctype="multipart/form-data">
+        <div class="container d-grid col-10 col-lg-6 col-md-6 col-sm-12">
+            <!-- file Upload -->
+            <div class="mb-3 ">
+                <label for="formFile" class="form-label">Upload .txt/.docx file</label>
+                <input class="form-control file" name="transFile" type="file" id="formFile">
+              </div>
+    
+              <!-- Input Prompt -->
+              <div class="mb-3 ">
+                <label for="prompt" class="form-label">Enter Your Instruction/Prompt</label>
+                <textarea class="form-control prompt" name="promptMsg" id="prompt" rows="3"></textarea>
+              </div>
+    
+              <!-- button -->
+              <div class="mb-3 ">
+                <button class="btn btn-info generateBtn" >Generate</button>
+              </div>
+        </div>
+    </form>
+
+    
+   <div class="container">
+    <div class="container invisible editorContainer ">
+        <div id="editor">
+            <p class="summaryText">hi</p>
+        </div>
+    </div>
+    <div>
+        <input class="form-control" id="recipientMail" type="email" name="recipientMail" placeholder="Recipient Mail">
+        <button class="btn btn-primary" id="btnMail">Send</button>
+    </div>
+   </div>
+
+   <h4 class="m-4 text-center text-danger">Please reload before Uploading New File</h4>
+
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.3/dist/quill.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
